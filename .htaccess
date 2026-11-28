@@ -1,0 +1,5 @@
+# 301 redirect: anubandhan.com -> anubandhlife.org (served by Hostinger)
+Options -Indexes
+RewriteEngine On
+RewriteRule (^|/)\.git(/|$) - [R=404,L]
+RewriteRule ^(.*)$ https://anubandhlife.org/$1 [R=301,L]
