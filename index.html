@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anubandhan — peer mentorship for job seekers</title>
+  <meta name="description" content="Anubandhan connects job aspirants with industry professionals for mock interviews, resume reviews and career guidance.">
+  <meta property="og:title" content="Anubandhan — peer mentorship for job seekers">
+  <meta property="og:description" content="Mock interviews, resume reviews and career guidance from people already working in your field.">
+  <meta property="og:url" content="https://anubandhan.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4532a'/%3E%3Ccircle cx='24' cy='32' r='11' fill='none' stroke='%23fff' stroke-width='6'/%3E%3Ccircle cx='40' cy='32' r='11' fill='none' stroke='%23fff' stroke-width='6'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #fffdf9; --bg-alt: #f7f1e8; --text: #23201c; --muted: #6a6158; --line: #e8ddcf;
+      --accent: #b4532a; --accent-ink: #ffffff; --accent-soft: #f6e4da; --radius: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #171412; --bg-alt: #1f1b18; --text: #f1ebe4; --muted: #b3a89c; --line: #352e28;
+        --accent: #e07b4f; --accent-ink: #171412; --accent-soft: #3a2519; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text);
+      font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+    a { color: var(--accent); }
+    h1, h2, h3 { line-height: 1.2; margin: 0 0 .5em; }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); letter-spacing: -0.02em; }
+    h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); }
+    h3 { font-size: 1.12rem; }
+    p { margin: 0 0 1em; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+    header { border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { font-weight: 700; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+    .brand span { color: var(--accent); }
+    .btn { display: inline-block; padding: 12px 20px; border-radius: 10px; background: var(--accent);
+      color: var(--accent-ink); text-decoration: none; font-weight: 600; border: 1px solid var(--accent); }
+    .btn:hover { filter: brightness(1.08); }
+    .btn-ghost { background: transparent; color: var(--accent); }
+    .hero { padding: 80px 0 56px; }
+    .eyebrow { color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; }
+    .lead { font-size: 1.2rem; color: var(--muted); max-width: 660px; }
+    .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    section { padding: 64px 0; }
+    .alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .card { padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); }
+    .card p { color: var(--muted); margin: 0; }
+    .step { counter-increment: s; }
+    .steps { counter-reset: s; }
+    .step h3::before { content: counter(s) ". "; color: var(--accent); }
+    ul.ticks { list-style: none; padding: 0; margin: 0 0 20px; }
+    ul.ticks li { padding-left: 24px; position: relative; margin-bottom: 6px; color: var(--muted); }
+    ul.ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+    .small { color: var(--muted); font-size: .9rem; }
+    footer { padding: 28px 0; color: var(--muted); font-size: .9rem; }
+    .foot { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .hero { padding: 56px 0 40px; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="/">Anubandh<span>an</span></a>
+      <a class="btn btn-ghost" href="#join">Join</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Peer mentorship network</p>
+        <h1>Get ready for your next job with people who already do it.</h1>
+        <p class="lead">Anubandhan connects job aspirants with industry professionals for mock interviews, resume reviews and honest career guidance.</p>
+        <div class="cta">
+          <a class="btn" href="mailto:contact@anubandhlife.org?subject=Anubandhan%3A%20I%20want%20help&amp;body=Name%3A%0AField%20%2F%20role%20I%20am%20aiming%20for%3A%0AExperience%20so%20far%3A%0AWhat%20I%20need%3A%20mock%20interview%20%2F%20resume%20review%20%2F%20career%20guidance%0ALinkedIn%20(optional)%3A%0A">I want help</a>
+          <a class="btn btn-ghost" href="mailto:contact@anubandhlife.org?subject=Anubandhan%3A%20I%20can%20help&amp;body=Name%3A%0AField%20and%20current%20role%3A%0AYears%20of%20experience%3A%0AI%20can%20offer%3A%20mock%20interviews%20%2F%20resume%20reviews%20%2F%20career%20guidance%0AHours%20per%20month%3A%0ALinkedIn%3A%0A">I can help</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2>What you get</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Mock interviews</h3><p>Practice with someone who interviews people for that role, then get specific feedback on what to fix.</p></div>
+          <div class="card"><h3>Resume reviews</h3><p>A professional in your field reads your resume the way a hiring manager would, and tells you what stands out and what doesn't.</p></div>
+          <div class="card"><h3>Career guidance</h3><p>Straight answers about switching fields, what to learn next, and how hiring really works where you want to go.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2>How it works</h2>
+        <div class="grid-3 steps">
+          <div class="card step"><h3>Tell us</h3><p>Write in with your field, your goal and the help you need.</p></div>
+          <div class="card step"><h3>Get matched</h3><p>We introduce you to a professional who works in that field.</p></div>
+          <div class="card step"><h3>Meet online</h3><p>Do the mock interview, review or guidance call, and keep in touch.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="join" class="alt">
+      <div class="wrap grid-2">
+        <div class="card">
+          <h3>Looking for a job?</h3>
+          <ul class="ticks">
+            <li>Students, freshers and career switchers</li>
+            <li>Any field where a professional can guide you</li>
+            <li>Tell us your goal and the help you need</li>
+          </ul>
+          <a class="btn" href="mailto:contact@anubandhlife.org?subject=Anubandhan%3A%20I%20want%20help&amp;body=Name%3A%0AField%20%2F%20role%20I%20am%20aiming%20for%3A%0AExperience%20so%20far%3A%0AWhat%20I%20need%3A%20mock%20interview%20%2F%20resume%20review%20%2F%20career%20guidance%0ALinkedIn%20(optional)%3A%0A">I want help</a>
+        </div>
+        <div class="card">
+          <h3>Working in the industry?</h3>
+          <ul class="ticks">
+            <li>Give an hour or two a month</li>
+            <li>Help people get into your field the right way</li>
+            <li>Choose what you offer and when</li>
+          </ul>
+          <a class="btn btn-ghost" href="mailto:contact@anubandhlife.org?subject=Anubandhan%3A%20I%20can%20help&amp;body=Name%3A%0AField%20and%20current%20role%3A%0AYears%20of%20experience%3A%0AI%20can%20offer%3A%20mock%20interviews%20%2F%20resume%20reviews%20%2F%20career%20guidance%0AHours%20per%20month%3A%0ALinkedIn%3A%0A">I can help</a>
+        </div>
+      </div>
+      <div class="wrap"><p class="small" style="margin-top:20px">We use your details only to find you a match, and share them with your match only after you agree.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>Anubandhan, an initiative of <a href="https://anubandhlife.org">Anubandh Life</a></span>
+      <a href="mailto:contact@anubandhlife.org">contact@anubandhlife.org</a>
+    </div>
+  </footer>
+</body>
+</html>
