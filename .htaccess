@@ -1,0 +1,5 @@
+# 301 redirect: 6digital.store -> 6digital.in (served by Hostinger)
+Options -Indexes
+RewriteEngine On
+RewriteRule (^|/)\.git(/|$) - [R=404,L]
+RewriteRule ^(.*)$ https://6digital.in/$1 [R=301,L]
