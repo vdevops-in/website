@@ -18,7 +18,7 @@ Longer term: mentees help build tools for Rakesh's wider ecosystem (anubandhlife
 - AWS (EC2, ALB, S3, IAM, CloudWatch, Lambda, Bedrock), Linux (Amazon Linux 2023), Nginx, MongoDB.
 - GitLab CI/CD on small runners, build-and-deploy scripting, monitoring with alerts only on state change, Ansible checks.
 - LLM cost and usage attribution on AWS Bedrock (request metadata, invocation logging, inference profiles).
-- Do not name eaciit, JKLC or any client on the site.
+- Never name Rakesh's employer or any of its clients on the site or in this repo.
 
 ## Offer details
 - 1:1 price and session length: **[confirm]**. The site says "Price on request".
@@ -39,7 +39,7 @@ Longer term: mentees help build tools for Rakesh's wider ecosystem (anubandhlife
 The old Next.js repo isn't visible to Claude's GitHub access, and its exact name is **[confirm]**. The decision is to overwrite or retire it, not to merge.
 
 ## Open items
-- [ ] Confirm how vdevops.in is deployed today (Hostinger web app or Vercel) and where DNS points.
+- [x] Deploy target settled: Hostinger plain website, cloned from this repo (28 Nov 2026).
 - [ ] Connect `vdevops-in/website` to the chosen host; retire the old Hostinger web app and its Neon/Resend setup once the new site is live.
 - [ ] Fill the three placeholders: ADPList link, price/session length, contact email.
 - [ ] Decide whether `vdevops-in/frontend` (empty) should be deleted.
