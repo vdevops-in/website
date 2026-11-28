@@ -16,7 +16,7 @@ Code for the public site **vdevops.in**. Owner: Rakesh Verma (DevOps lead, 15+ y
 - `.htaccess`: HTTPS, 404 page, clean URLs (`/mentoring` serves `mentoring.html`), security headers, and blocks `.git`, `docs/`, `.md` and `.json` from being served.
 
 ## Files
-- `index.html`: single landing page with hero, three pillars, mentoring, AWS audit packages, companies, resources and contact. Contact email for now: observer@rakeshverma.org.
+- `index.html`: single landing page with hero, three pillars, mentoring, AWS audit packages, companies, resources and contact. Contact email: hello@vdevops.in.
 - `styles.css`: all styling; light and dark via `prefers-color-scheme`; mobile breakpoint 760px.
 - `404.html`, `favicon.svg`, `README.md`.
 - Placeholders still to fill carry a `data-todo="…"` attribute: `grep -n data-todo *.html`.
@@ -25,6 +25,8 @@ Code for the public site **vdevops.in**. Owner: Rakesh Verma (DevOps lead, 15+ y
 - Keep it fast and simple. No dependencies unless Rakesh asks. If a blog is needed, propose Astro first and wait for approval.
 - Check at 375px and 1280px wide, light and dark, before committing.
 - Never commit secrets, keys, tokens or personal data.
+- Never mention Rakesh's personal website or use its email anywhere in this repo or on the site.
+- Every page's footer credits the builder: "Website by 6digital.in" linking to https://6digital.in.
 - Small commits with clear messages.
 - Be crisp. Ask before large rewrites, and ask instead of assuming architecture or deploy decisions.
 - Push only when Rakesh says so.
