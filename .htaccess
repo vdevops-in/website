@@ -1,3 +1,25 @@
+# BEGIN 6digital hardening 2026-12-28 (one address, security headers, scanner and probe filter)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# One address: no www
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+# Vulnerability scanners. Search engines and link-preview bots are not affected.
+RewriteCond %{HTTP_USER_AGENT} (sqlmap|nikto|masscan|nmap|acunetix|netsparker|wpscan|dirbuster|gobuster|ffuf|nuclei|zgrab|whatweb|nessus|openvas|jaeles) [NC]
+RewriteRule ^ - [F,L]
+# Probes and private files
+RewriteRule (^|/)(\.env|\.git|\.svn|\.user\.ini|\.ftp-deploy-sync-state\.json|composer\.(json|lock)|package(-lock)?\.json|wp-config\.php|wp-login\.php|xmlrpc\.php|phpmyadmin)(/|$) - [F,L,NC]
+RewriteRule \.(sql|bak|old|orig|swp|log|sh)$ - [F,L,NC]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+Header always unset X-Powered-By
+Header unset X-Powered-By
+</IfModule>
+# END 6digital hardening
+
 # vdevops.in — Apache/LiteSpeed rules for Hostinger
 
 Options -Indexes
