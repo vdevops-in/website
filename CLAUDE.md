@@ -13,6 +13,7 @@ Code for the public site **vdevops.in**. Owner: Rakesh Verma (DevOps lead, 15+ y
 
 ## Stack
 - Plain HTML + one CSS file. No build step, no npm, no frameworks, no external scripts or fonts.
+- `account/`: small PHP area for "Sign in with Anubandhan" (anubandhan.com is the identity provider; all mentoring lives there). Secrets live in `vdevops-config.php` outside `public_html`, never in this repo.
 - `.htaccess`: HTTPS, 404 page, clean URLs (`/mentoring` serves `mentoring.html`), security headers, and blocks `.git`, `docs/`, `.md` and `.json` from being served.
 
 ## Files
